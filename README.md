@@ -9,3 +9,11 @@ Performing aggregations using agg().
 - Practiced combining datasets using `pd.merge()`.
 - Learned data reshaping techniques using Melt and Pivot in Pandas.
 - Worked with customer and order datasets to understand data relationships.
+## Pandas Concatenation (`concat()`)
+
+- `pd.concat()` combines multiple DataFrames.
+- `axis=0`: Row-wise concatenation.
+- `axis=1`: Column-wise concatenation.
+- `ignore_index=True`: Resets index.
+pd.concat([df1, df2], ignore_index=True)
+```
